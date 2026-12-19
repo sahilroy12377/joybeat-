@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface_canvas">#F4F6F8</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="surface_nav">#FFFFFF</color>
+    <color name="surface_subtle">#EEF2F5</color>
+    <color name="border_hairline">#E2E8F0</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#64748B</color>
+
+    <color name="accent_teal">#0F766E</color>
+    <color name="accent_teal_soft">#E6F4F2</color>
+
+    <color name="status_ok">#0F766E</color>
+    <color name="status_warn">#B45309</color>
+    <color name="status_warn_soft">#FEF3C7</color>
+    <color name="status_missing">#B91C1C</color>
+    <color name="status_unknown">#9A3412</color>
+    <color name="status_unknown_soft">#FFEDD5</color>
+
+    <color name="overlay_backdrop">#7A0F172A</color>
+    <color name="button_dark">#0F172A</color>
+    <color name="button_dark_text">#FFFFFF</color>
+</resources>

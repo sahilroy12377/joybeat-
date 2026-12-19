@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="180dp"
+    android:viewportWidth="180"
+    android:viewportHeight="180">
+
+    <!-- Outer radar pulse ring -->
+    <group
+        android:name="ringOuter"
+        android:pivotX="90"
+        android:pivotY="90"
+        android:scaleX="1"
+        android:scaleY="1">
+        <path
+            android:name="ringOuterPath"
+            android:fillColor="#00000000"
+            android:pathData="M90,22 A68,68 0,1 1,89.99 22 Z"
+            android:strokeAlpha="0.35"
+            android:strokeColor="#9A3412"
+            android:strokeWidth="3" />
+    </group>
+
+    <!-- Inner radar pulse ring -->
+    <group
+        android:name="ringInner"
+        android:pivotX="90"
+        android:pivotY="90"
+        android:scaleX="1"
+        android:scaleY="1">
+        <path
+            android:name="ringInnerPath"
+            android:fillColor="#00000000"
+            android:pathData="M90,42 A48,48 0,1 1,89.99 42 Z"
+            android:strokeAlpha="0.55"
+            android:strokeColor="#C2410C"
+            android:strokeWidth="3" />
+    </group>
+
+    <!-- Center clean shield/circle silhouette -->
+    <path
+        android:fillColor="#FFEDD5"
+        android:pathData="M90,54 A36,36 0,1 1,89.99 54 Z" />
+
+    <!-- Question mark emblem for unrecognized audio device -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M79,78 C79,70 84,66 90,66 C96,66 101,70 101,76 C101,82 96,85 92,88 C90,89.5 90,91 90,95"
+        android:strokeColor="#9A3412"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="6" />
+    <path
+        android:fillColor="#9A3412"
+        android:pathData="M90,104 A4,4 0,1 1,89.99 104 Z" />
+</vector>

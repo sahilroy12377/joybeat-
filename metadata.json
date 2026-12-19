@@ -1,0 +1,6 @@
+{
+  "name": "SoundPop Android Companion",
+  "description": "Lightweight Native Android Kotlin and XML headset pop-up app with interactive overlay preview, on-device analytics simulator, and downloadable Android Studio project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

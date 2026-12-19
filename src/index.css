@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@keyframes overlayBackdropIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes overlaySheetIn {
+  from {
+    opacity: 0;
+    transform: translateY(38px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes heroProductEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes heroFloatGentle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes dismissProgress {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+
+.anim-backdrop-in {
+  animation: overlayBackdropIn 200ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.anim-sheet-in {
+  animation: overlaySheetIn 280ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.anim-hero-enter {
+  animation: heroProductEntrance 340ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.anim-hero-float {
+  animation: heroFloatGentle 3.2s ease-in-out infinite;
+}
+
+.anim-dismiss-bar {
+  transform-origin: left center;
+  animation: dismissProgress linear forwards;
+}
+
+@keyframes unknownAlertPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.72);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes unknownRingOuter {
+  0%, 100% {
+    transform: scale(0.88);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+@keyframes unknownRingInner {
+  0%, 100% {
+    transform: scale(0.92);
+  }
+  50% {
+    transform: scale(1.12);
+  }
+}
+
+.anim-unknown-pop {
+  animation: unknownAlertPop 340ms cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.anim-unknown-outer {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: unknownRingOuter 3.2s ease-in-out infinite;
+}
+
+.anim-unknown-inner {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: unknownRingInner 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-backdrop-in,
+  .anim-sheet-in,
+  .anim-hero-enter,
+  .anim-hero-float,
+  .anim-dismiss-bar,
+  .anim-unknown-pop,
+  .anim-unknown-outer,
+  .anim-unknown-inner {
+    animation: none !important;
+  }
+}

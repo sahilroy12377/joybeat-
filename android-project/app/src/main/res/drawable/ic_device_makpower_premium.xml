@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="180dp"
+    android:viewportWidth="180"
+    android:viewportHeight="180">
+
+    <!-- Subtle soft halo behind the wired headset vector (transparent canvas) -->
+    <path
+        android:fillColor="#E6F4F2"
+        android:fillAlpha="0.55"
+        android:pathData="M90,26 A64,64 0,1 1,89.99 26 Z" />
+
+    <!-- Left & right angled earphone cables merging at Y-splitter -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M56,74 C56,102 74,110 90,118"
+        android:strokeColor="#0F172A"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.5" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M124,74 C124,102 106,110 90,118"
+        android:strokeColor="#0F172A"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.5" />
+
+    <!-- Center main cord down to 3.5mm jack -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M90,118 L90,136"
+        android:strokeColor="#0F172A"
+        android:strokeLineCap="round"
+        android:strokeWidth="5" />
+
+    <!-- Y-Splitter collar -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M84,114 L96,114 L94,124 L86,124 Z" />
+
+    <!-- In-line microphone capsule on right wire -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M111,88 L121,92 L117,104 L107,100 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M114,94 A1.8,1.8 0,1 1,113.99 94 Z" />
+
+    <!-- Left earphone housing + silicone tip -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M43,54 C43,45 50,40 58,40 C65,40 70,46 70,54 L70,66 C70,73 64,77 56,77 C48,77 43,72 43,65 Z" />
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M49,50 L62,50 L62,67 L49,67 Z" />
+    <path
+        android:fillColor="#334155"
+        android:pathData="M36,53 C36,48 40,46 44,47 L44,69 C40,70 36,68 36,63 Z" />
+
+    <!-- Right earphone housing + silicone tip -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M137,54 C137,45 130,40 122,40 C115,40 110,46 110,54 L110,66 C110,73 116,77 124,77 C132,77 137,72 137,65 Z" />
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M118,50 L131,50 L131,67 L118,67 Z" />
+    <path
+        android:fillColor="#334155"
+        android:pathData="M144,53 C144,48 140,46 136,47 L136,69 C140,70 144,68 144,63 Z" />
+
+    <!-- 3.5mm Audio Jack Plug -->
+    <path
+        android:fillColor="#334155"
+        android:pathData="M85,134 L95,134 L95,146 L85,146 Z" />
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M88,146 L92,146 L92,158 L88,158 Z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M88,150 L92,150 L92,151.5 L88,151.5 Z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M88,154 L92,154 L92,155.5 L88,155.5 Z" />
+</vector>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Joybeat</string>
+    <string name="channel_name">Joybeat Monitor</string>
+    <string name="channel_description">Keeps Joybeat ready to show your headphone pop-up and track listening time.</string>
+    <string name="notif_title">Joybeat is ready</string>
+    <string name="notif_idle">Watching for headphones and earbuds</string>
+
+    <string name="tab_overview">Overview</string>
+    <string name="tab_devices">Devices</string>
+    <string name="tab_logs">Logs</string>
+    <string name="tab_permissions">Permissions</string>
+
+    <string name="no_usage_yet">No usage recorded yet</string>
+    <string name="no_logs_yet">No listening sessions yet. Connect your headphones or plug in a headset to begin.</string>
+    <string name="showing_last_48h">Showing last 48 hours</string>
+    <string name="btn_test_overlay">[TEST] Overlay</string>
+    <string name="btn_start_monitor">Start Monitor</string>
+    <string name="btn_stop_monitor">Stop Monitor</string>
+    <string name="tap_to_dismiss">Tap anywhere to close</string>
+    <string name="battery_not_available">Battery not available</string>
+    <string name="signal_not_available">Signal data not available</string>
+    <string name="wired_no_rf">Wired connection (no RF signal)</string>
+    <string name="unknown_device_badge">Unknown Device</string>
+    <string name="unknown_device_message">Srikn, this is not your device</string>
+    <string name="zero_duration">0 sec</string>
+</resources>
